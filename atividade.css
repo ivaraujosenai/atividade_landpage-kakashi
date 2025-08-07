@@ -1,0 +1,269 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+header img{
+    width: 100%;
+    max-width: 100px;
+    height: auto;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1024px;
+    height: auto;
+}
+
+main .container-banner{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 800px;
+    align-items: center;
+    justify-content: center;    
+}
+
+main .container-banner nav{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+main .container-banner nav a{
+    padding: 20px;
+    color: white;
+    text-decoration: none;
+    border: 0;
+}
+
+main .container-banner nav a:hover{
+    border-bottom: 1px solid white;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+main .container-banner section{
+    display: flex;
+}
+
+main .container-banner section article{}
+
+main .container-banner section article h1{
+    font-size: 5rem;
+    color: white;
+}
+
+.banner{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+}
+
+.container-conteudo{}
+
+.borda-branca{
+    border: 3px solid white;
+    border-radius: 15px;
+}
+
+.container-conteudo section{
+    height: 600px;
+}
+
+.container-historia{
+    display: flex;
+}
+
+.container-historia img{}
+
+.container-historia article{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+}
+
+.container-historia article h2{
+    color: white;
+    font-size: 2rem;
+}
+.container-historia article p{
+    color: white;
+    font-size: 1rem;
+}
+
+.container-patente{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container-patente h1{
+    width: 100%;
+    padding: 10px;
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.texto-patente{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-patente article{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container-patente article h2{
+    width: 100%;
+    padding: 10px;
+    border-bottom: 2px solid white;
+    color: white;
+}
+
+.container-patente article p{
+    color: white;
+}
+
+.quadro-conquistas{
+    width: 33%;
+}
+
+.container-conquistas{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+.container-conquistas h1{
+    font-size: 2rem;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+.container-conquistas article{
+    display: flex;
+    flex-direction: row;
+}
+
+.conteudo-conquistas{
+    display: flex;
+    width: 100%;
+}
+
+.quadros{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+    gap: 10px;
+    padding: 10px;
+}
+
+.quadros article{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.quadro-maior{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+}
+
+
+
+.quadro-conquistas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+    gap: 10px;
+}
+
+.quadros img{
+    width: 100%;
+    max-width:90px;
+    height: 120px;
+}
+
+.quadro-maior img{
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+
+.quadro-kage{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.quadro-conquistas{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.quadro-conquistas h3{
+    color: white;
+    font-size: 1.5rem;
+}
+.quadro-conquistas p{
+    color: white;
+    font-size: 1rem;
+}
+
+.borda-branca-esq{
+    border-left: 1px solid white;
+}
+
+.borda-branca-baixo{
+    border-bottom: 1px solid white;
+}
+
+.rodape{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.rodape p{
+    color: white;
+    padding: 10px;
+}
