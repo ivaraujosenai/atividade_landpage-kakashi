@@ -53,6 +53,7 @@ main .container-banner nav a{
     color: white;
     text-decoration: none;
     border: 0;
+    border-bottom: 1px solid transparent;
 }
 
 main .container-banner nav a:hover{
